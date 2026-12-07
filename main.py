@@ -1,9 +1,9 @@
 #comentario
 from datetime import date
 
-from producto import Producto
-from producto_digital import ProductoDigital
-from producto_perecible import ProductoPerecible
+from dominio.producto import Producto
+from dominio.producto_digital import ProductoDigital
+from dominio.producto_perecible import ProductoPerecible
 
 arroz = Producto(codigo='A001', nombre='Arroz 2Kg.', precio=2.10, stock=10, costo=1.9)
 yogurt = ProductoPerecible(nombre='Yogurt 15 ml', codigo='Y001',

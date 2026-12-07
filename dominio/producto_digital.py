@@ -1,7 +1,5 @@
-#Comentario para mostrar Git
-from descontable import Descontable
-from producto import Producto
-
+from dominio.producto import Producto
+from dominio.descontable import Descontable
 
 class ProductoDigital(Producto, Descontable):
     """

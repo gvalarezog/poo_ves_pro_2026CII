@@ -1,6 +1,6 @@
 from datetime import date
 
-from producto import Producto
+from dominio.producto import Producto
 
 class ProductoPerecible(Producto):
     """
